@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0c0a09;
+  --foreground: #fef3c7;
+  --gold: #d4af37;
+  --gold-light: #fbbf24;
+  --gold-dark: #b45309;
+  --safe-area-inset-top: env(safe-area-inset-top, 0px);
+  --safe-area-inset-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  padding-bottom: var(--safe-area-inset-bottom);
+}
+
+/* 金碧辉煌：金色光晕 */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  .gold-glow {
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.15), 0 0 40px rgba(212, 175, 55, 0.08);
+  }
+  .gold-border {
+    border-color: rgba(212, 175, 55, 0.4);
+  }
+}
